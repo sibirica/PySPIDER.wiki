@@ -28,7 +28,9 @@ Moreover, it is often useful to have a manner to, given an index, obtain where i
 {0: [0, 1], 1: [0], 2: [2, 3]}
 ```
 
-This tells us that the index `0` (which represents `i`) is present in the `0`th and `1`st elements of our term (per our convention these are, respectively `u` and its differential operator). The index `1` (`j`) is present only on the `0`th element (`u` per our convention). Finally, the index `2` (`k`) is present in the `2`nd and `3`rd elements (respectively `v` and its derivative, per our convention). Hence, this `labels` read the same term as our `index_list`, that is ![f3].
+This tells us that the index `0` (which represents `i`) is present in the `0`th and `1`st elements of our term (per our convention these are, respectively `u` and its differential operator). The index `1` (`j`) is present only on the `0`th element (`u` per our convention). Finally, the index `2` (`k`) is present in the `2`nd and `3`rd elements (respectively `v` and its derivative, per our convention). Hence, these `labels` read the same term as our `index_list`, that is, ![f3].
+
+These two representations may be intercalated through the `index_list_to_labels` and `labels_to_index_list` functions.
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=v_i
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=d_iv_i=0
