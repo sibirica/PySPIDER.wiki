@@ -32,6 +32,8 @@ This tells us that the index `0` (which represents `i`) is present in the `0`th 
 
 These two representations may be intercalated through the `index_list_to_labels` and `labels_to_index_list` functions.
 
+NOTE: the `index_list_to_labels` function doesn't always sort the dictionary by key value.
+
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=v_i
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=d_iv_i=0
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=d_{i}u_{ij}d_kv_k
