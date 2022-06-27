@@ -1,0 +1,1 @@
+Welcome to the SPIDER_discrete wiki! This is a work in progress to document more intricate functionalities of this library that would be too long or otherwise inappropriate for a docstring or in-line comment.
