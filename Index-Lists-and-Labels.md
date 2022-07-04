@@ -16,19 +16,19 @@ In our convention, a `LibraryTerm` with `n` observables will store its indexes i
 num_to_let_dict = {0: 'i', 1: 'j', 2: 'k', 3: 'l', 4: 'm', 5: 'n', 6: 'p'}
 ```
 
-Then, we establish that the observable stored in the `n`th position of the `obs_list` attribute will have its indexes stored in the `2n`th positioned list of the `index_list` attribute, whereas its derivative's indexes will be stored in the `(2n + 1)`th positioned list of the `index_list` attribute. For example, the Library Term representing ![f3] would have the following `index_list`:
+Then, we establish that the observable stored in the `n`th position of the `obs_list` attribute will have its indexes stored in the `(2n+1)`th positioned list of the `index_list` attribute, whereas its derivative's indexes will be stored in the `2n`th positioned list of the `index_list` attribute. For example, the Library Term representing ![f3] would have the following `index_list`:
 
 ```
-[[0,1],[0],[2],[2]]
+[[0],[0,1],[2],[2]]
 ```
 
 Moreover, it is often useful to have a manner to, given an index, obtain where it is applied. For this reason, indexes are also stored in a dictionary through the `labels` attribute. In this dictionary, the dictionary keys are the index numbers and the values are a list of where this index is applied. For example, suppose we have the observables `u` and `v` stored, in this order, alongside with the following `labels` dictionary:
 
 ```
-{0: [0, 1], 1: [0], 2: [2, 3]}
+{0: [0, 1], 1: [1], 2: [2, 3]}
 ```
 
-This tells us that the index `0` (which represents `i`) is present in the `0`th and `1`st elements of our term (per our convention these are, respectively `u` and its differential operator). The index `1` (`j`) is present only on the `0`th element (`u` per our convention). Finally, the index `2` (`k`) is present in the `2`nd and `3`rd elements (respectively `v` and its derivative, per our convention). Hence, these `labels` read the same term as our `index_list`, that is, ![f3].
+This tells us that the index `0` (which represents `i`) is present in the `0`th and `1`st elements of our term (per our convention these are, in reverse order `u` and its differential operator). The index `1` (`j`) is present only on the `1`st element (`u` per our convention). Finally, the index `2` (`k`) is present in the `2`nd and `3`rd elements (in reverse order `v` and its derivative, per our convention). Hence, these `labels` read the same term as our `index_list`, that is, ![f3].
 
 These two representations may be intercalated through the `index_list_to_labels` and `labels_to_index_list` functions.
 
